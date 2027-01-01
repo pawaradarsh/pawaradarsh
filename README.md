@@ -27,6 +27,7 @@ I use data to study business problems such as late deliveries, employee attritio
 ## Internship
 
 **AI/ML and Python Intern, iBase Technology** (2 months)
+
 Project: Customer Churn Prediction System
 
 ## Contact
